@@ -1,0 +1,71 @@
+/* ========== HEADER STYLES ========== */
+header {
+  height: 50px;
+  line-height: 50px;
+  background: #2d3748;
+  color: white;
+  width: 100%;          /* ensure full width */
+  display: flex;        /* so the logo stays left-aligned */
+  align-items: center;
+  padding: 0 15px;      /* space inside */
+  box-sizing: border-box;
+}
+
+
+.logo {
+  font-size: 16pt;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+/* ========== FOOTER STYLES ========== */
+footer {
+  height: 30px;
+  line-height: 30px;
+  background: #2d3748;
+  color: white;
+  font-size: 8pt;
+  text-align: center;
+}
+
+/* ========== MAIN SECTION (GRID) ========== */
+section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  width: 100%;          /* full width */
+}
+
+
+/* ========== CARD CONTAINER ========== */
+.card {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* ========== IMAGE STYLING ========== */
+.card img {
+  width: 100%;
+  height: 200px; /* Same height for all images */
+  object-fit: cover; /* Crop to fit without distortion */
+  display: block;
+}
+
+/* ========== LABEL INSIDE CARD ========== */
+.card label {
+  display: block;
+  padding: 10px;
+  cursor: pointer;
+}
